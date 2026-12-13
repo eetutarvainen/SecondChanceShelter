@@ -364,6 +364,10 @@ button:hover {
   margin-top: auto;
 }
 
+.card-body .buttons {
+  margin-top: auto;
+}
+
 .card-body p {
   text-align: left;
   margin-left: 0;
@@ -373,6 +377,10 @@ button:hover {
   color: var(--accent-text);
   font-size: 0.92rem;
   font-weight: bold;
+}
+
+.grid + p {
+  margin-top: 32px;
 }
 
 /* Työpaikkakortit */

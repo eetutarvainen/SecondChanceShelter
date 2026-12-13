@@ -67,7 +67,9 @@ sections on the page. This keeps the website's appearance consistent.
 - **Home page (`index.html`):** Edit introduction text, statistics,
   featured cards, opening hours and partners in their respective `section`
   elements. Changes to the animal cards on the home page do not automatically
-  update `animals.html`, so check both pages when necessary.
+  update `animals.html`, so check both pages when necessary. Each home page card 
+  has an Apply link and a "See all dogs" or "See all cats" button that points to 
+  animals.html#dogs or animals.html#cats.
 - **Adoption (`adoption.html`):** Edit the adoption process steps and
   information to consider before adopting. Keep the form field `name` and
   `id` values unless the form functionality is also being changed.
